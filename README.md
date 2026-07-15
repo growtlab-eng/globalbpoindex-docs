@@ -22,6 +22,6 @@ Astro 7 (SSG + SSR routes) · Tailwind 4 · Supabase · Vercel · Anthropic SDK 
 ## Links
 
 - 🌐 **Live site:** [globalbpoindex.com](https://globalbpoindex.com)
-- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/my-portfolio)
+- 📇 **More projects:** [Portfolio](https://github.com/growtlab-eng/Anuurag-Singh-Portfolio)
 
 > Source code is private. This repository documents the product.
